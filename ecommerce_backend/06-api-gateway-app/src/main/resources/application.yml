@@ -1,0 +1,46 @@
+spring:
+  application:
+    name: 06-api-gateway-app
+  cloud:
+    gateway:
+      routes:
+      - id: app-01
+        uri: lb://Customer-Api
+        predicates:
+          - Path=/customer/**
+      - id: app-02
+        uri: lb://Product-Api
+        predicates:
+          - Path=/ecomm/**
+      - id: app-03
+        uri: lb://Admin-Api
+        predicates:
+          - Path=/admin/**
+        filters:
+          - AppFilter
+      - id: app-04
+        uri: lb://Orders-Api
+        predicates:
+          - Path=/orders/**
+        filters:
+          - AppFilter
+      globalcors:
+        cors-configurations:
+          '[/**]':
+            allowedOrigins: "http://localhost:3000"
+            allowedMethods:
+              - GET
+              - POST
+              - PUT
+              - DELETE
+            allowedHeaders: "*"
+            allowCredentials: true
+            
+  main:
+    web-application-type: reactive
+    
+server:
+  port: 4444
+  
+  
+

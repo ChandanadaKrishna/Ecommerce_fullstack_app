@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: Admin-Api
+
+#  datasource:
+#    password: root
+#    url: jdbc:mysql://localhost:3306/ecomm
+#    username: root
+#  jpa:
+#    hibernate:
+#      ddl-auto: update
+#    properties:
+#      hibernate:
+#        format_sql: true
+#    show-sql: true
+#  boot:
+#    admin:
+#      client:
+#        url: http://localhost:2222/
+  config:
+    import:
+    - optional:configserver:http://localhost:5051
+#server:
+#  port: 8085
+  

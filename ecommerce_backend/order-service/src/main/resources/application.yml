@@ -1,0 +1,28 @@
+spring:
+  application:
+    name: Orders-Api
+    
+#  datasource:
+#    username: root
+#    password: root
+#    url: jdbc:mysql://localhost:3306/ecomm
+#
+#  jpa:
+#    show-sql: true
+#    hibernate:
+#      ddl-auto: update
+#  boot:
+#    admin:
+#      client:
+#        url: http://localhost:2222/ 
+  config:
+    import:
+    - optional:configserver:http://localhost:5051
+#razorpay:
+#  key:
+#    id: rzp_test_mOD8IRgqoi1FwD
+#  secret:
+#    key: TsAhh2r0aZDeATKQ9HJENBL7 
+#server:
+#  port: 8081
+

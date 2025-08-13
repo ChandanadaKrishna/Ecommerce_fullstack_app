@@ -1,0 +1,21 @@
+
+
+@media (min-width:992px){
+    .mt-lg-120{
+        margin: 120px 80px 30px 80px  !important;
+    }
+    .viewOrder-img{
+        height: 120px;
+        width: 90px;
+    }
+}
+
+@media (max-width:767px){
+    .mt-lg-120{
+        padding: 10px;
+    }
+    .viewOrder-img{
+        height: 80px;
+        width: 60px;
+    }
+}

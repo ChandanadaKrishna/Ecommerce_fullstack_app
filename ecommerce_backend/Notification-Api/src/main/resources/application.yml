@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: Notification-Api
+
+  config:
+    import:
+    - optional:configserver:http://localhost:5051
+

@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: 07-config-server-app
+  cloud:
+    config:
+      server:
+        git:
+          uri: https://github.com/ChandanadaKrishna/EcommConfigProperties
+          username: krishnachandanada2002@gmail.com
+          password: 
+server:
+  port: 5051

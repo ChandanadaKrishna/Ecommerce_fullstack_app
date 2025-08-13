@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: 01-service_registry-app
+
+server:
+  port: 8761
+
+eureka:
+  client:
+    register-with-eureka: false 
